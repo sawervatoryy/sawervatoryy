@@ -3,7 +3,7 @@
 ### about
 Self-taught software engineer and **Minecraft Java developer**. Specializing in building high-performance server plugins, optimizing JVM/Paper/Velocity architectures, and troubleshooting deep infrastructure issues.
 
-🌐 [github.com/sawervatoryy](https://github.com/sawervatoryy) • ✉️ [t.me/jarEncrypted](https://t.me/jarEncrypted)
+🌐 [github.com/sawervatoryy](https://github.com/sawervatoryy) • 📚 [MirageStudio Docs](https://gitbook.io) • ✉️ [t.me/jarEncrypted](https://t.me/jarEncrypted)
 
 ---
 
@@ -25,11 +25,11 @@ Self-taught software engineer and **Minecraft Java developer**. Specializing in 
 
 ### featured projects
 
-#### [Custom Minecraft Plugins]
-**High-Performance Server Solutions** — *Developer*
+#### Custom Minecraft Plugins (MirageStudio)
+**High-Performance Server Solutions** — *Lead Developer*
 
-Development and deployment of custom Java plugins optimized for high player-count servers.
-- Asynchronous data management and database integration (MySQL/PostgreSQL)
+Development and deployment of custom Java plugins optimized for high player-count servers ([view full documentation](https://gitbook.io)).
+- Asynchronous data management and database integration (MySQL/PostgreSQL/SQLite)
 - Custom API bridges between Velocity/BungeeCord proxies and game servers
 - Deep performance optimization to eliminate TPS drops and server lag
 
@@ -48,5 +48,5 @@ Full infrastructure setup for high-load Minecraft servers and community networks
 ### activity
 
 <p align="center">
-  <b>false</b>
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
 </p>
